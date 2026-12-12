@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v1",
+  "name": "earth-magnetosphere",
+  "domain": "cosmos",
+  "fiction": false,
+  "quality_profile": "production16",
+  "entry_source": "source/earth-magnetosphere.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml"
+}

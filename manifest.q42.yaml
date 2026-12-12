@@ -1,0 +1,43 @@
+---
+"@context":
+  "@vocab": "https://qualiadb.org/schema/q42#"
+  ecopunk: "https://ecopunk.org/ontology/biosphere#"
+  cosmos: "https://ecopunk.org/ontology/cosmos#"
+  qudt: "http://qudt.org/schema/qudt/"
+  unit: "http://qudt.org/vocab/unit/"
+  dct: "http://purl.org/dc/terms/"
+"@id": "https://ecopunk.org/entity/cosmos/earth-magnetosphere"
+"@type":
+  - "HypermediaAssetManifest"
+  - "cosmos:NaturalCosmicBody"
+schema_version: "yaml-ld-q42/v2"
+name: "earth-magnetosphere"
+slug: "earth-magnetosphere"
+title: "Earth Magnetosphere (Shue Magnetopause, Tail Lobes & Plasmasphere)"
+iau_designation: "Terrestrial Magnetosphere & Van Allen Belts"
+domain: "cosmos"
+epistemic_zone: "empirical"
+embodiment_mode: "holographic_10d_v2"
+fiction: false
+quality_profile: "production16"
+export_ai_tools: true
+dct:creator: "Timothy Charles Holborn"
+dct:license: "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+unit_scale_note: "Authored on unit host frame (R=1.0 m) scaled at runtime via OcsFrameNode.radius_m = 63710000.0 m"
+physical_parameters_si:
+  reference_radius_m: 63710000.0
+  reference_mass_kg: 100000000.0
+  sidereal_spin_period_s: 86164.0905
+  axial_obliquity_deg: 11.5
+representation_profiles:
+  - "film"
+  - "open_world_game"
+  - "cartoon"
+multiscale_strata:
+  L0_Continuum: "shue_magnetopause_and_magnetotail_current_m64"
+  L1_RigidArticulated: "skl2_tilted_dipole_bow_shock_tail_rig"
+  L2_SoftBodyFluid: "solar_wind_dynamic_pressure_compression"
+  L3_MolecularChemical: "o_plus_h_plus_he_plus_ring_current_ions"
+  L4_CellularBiological: "ionizing_radiation_shielding_for_biosphere"
+  L5_EcologicalGeomorphic: "auroral_oval_ionospheric_joule_heating"
+  L6_QuantumPhysics: "alfven_whistler_chorus_waves_dungey_reconnection"

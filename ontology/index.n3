@@ -1,0 +1,17 @@
+@prefix qualia: <https://qualiadb.org/ontology/> .
+@prefix cosmos: <https://ecopunk.org/ontology/cosmos#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://ecopunk.org/entity/cosmos/earth-magnetosphere>
+    a cosmos:NaturalCosmicBody ;
+    dct:title "Earth Magnetosphere (Shue Magnetopause, Tail Lobes & Plasmasphere)" ;
+    dct:creator "Timothy Charles Holborn" ;
+    dct:license <https://creativecommons.org/licenses/by-nc-nd/4.0/> ;
+    qualia:stratumL0 "shue_magnetopause_and_magnetotail_current_m64" ;
+    qualia:stratumL1 "skl2_tilted_dipole_bow_shock_tail_rig" ;
+    qualia:stratumL2 "solar_wind_dynamic_pressure_compression" ;
+    qualia:stratumL3 "o_plus_h_plus_he_plus_ring_current_ions" ;
+    qualia:stratumL4 "ionizing_radiation_shielding_for_biosphere" ;
+    qualia:stratumL5 "auroral_oval_ionospheric_joule_heating" ;
+    qualia:stratumL6QuantumPhysics "alfven_whistler_chorus_waves_dungey_reconnection" .
