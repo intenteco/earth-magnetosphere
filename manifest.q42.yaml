@@ -41,3 +41,13 @@ multiscale_strata:
   L4_CellularBiological: "ionizing_radiation_shielding_for_biosphere"
   L5_EcologicalGeomorphic: "auroral_oval_ionospheric_joule_heating"
   L6_QuantumPhysics: "alfven_whistler_chorus_waves_dungey_reconnection"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:92f1459d082a6a10cf65fd89fe9943983fabd51db7e00fbe4c33de514d758cac"
+  pre_upgrade_sha256: "92f1459d082a6a10cf65fd89fe9943983fabd51db7e00fbe4c33de514d758cac"
